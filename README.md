@@ -1,3 +1,3 @@
-# RMK COD
+# COD Gestecom
 
-Écran de l'application Shopify RMK COD. Aucune clé ni donnée client ici.
+Écran de l'application Shopify COD Gestecom. Aucune clé ni donnée client ici.
